@@ -1,5 +1,7 @@
 # MIMO Detector Study
 
+![mimo-detection technical overview](docs/figure.jpg)
+
 **Subject: Wireless Communication**
 
 Zero-forcing, MMSE, successive cancellation, K-best and sphere detectors for multi-antenna links.
